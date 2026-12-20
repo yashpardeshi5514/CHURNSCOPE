@@ -1,229 +1,227 @@
 # CHURNSCOPE
 
-## Intelligent Customer Churn Prediction
-## & Business Decision Support System
+### Intelligent Customer Churn Prediction & Business Decision Support System
 
-CHURNSCOPE is an end-to-end machine learning
-application that predicts customer churn, explains
-prediction factors, and provides actionable customer
-retention recommendations.
+## Project Overview
 
-## Project Objectives
+CHURNSCOPE is an end-to-end machine learning system designed to predict customer churn in the telecommunications industry. It analyzes customer demographics, subscription services, contract information and billing details to identify customers who may discontinue their services.
 
-- Analyze customer behavior and churn patterns.
-- Build and compare classification models.
-- Predict individual customer churn risk.
-- Explain predictions using Explainable AI.
-- Support business retention decisions.
+The system provides churn predictions, probability estimates, feature importance analysis and practical customer retention recommendations.
 
-## Technology Stack
+## Objectives
+
+- Understand customer churn patterns through exploratory data analysis.
+- Clean and preprocess customer data.
+- Develop and compare classification models.
+- Evaluate model performance using appropriate metrics.
+- Identify important predictive features.
+- Provide a working customer churn prediction interface.
+
+## Dataset
+
+**Dataset:** IBM Telco Customer Churn
+
+**Source:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+- Total records: 7,043
+- Original columns: 21
+- Model input features: 19
+- Target variable: Churn
+- Positive class: 1 — Churned
+- Negative class: 0 — Retained
+
+The dataset is used for educational and assessment purposes. Its redistribution and usage remain subject to the original dataset terms.
+
+## Technologies Used
 
 - Python
-- Pandas and NumPy
+- Pandas
+- NumPy
 - Scikit-learn
-- Matplotlib and Seaborn
-- Plotly
-- SHAP
+- Matplotlib
+- Seaborn
 - Streamlit
+- Joblib
+- Jupyter Notebook
 
-## Installation
+## Machine Learning Workflow
 
-pip install -r requirements.txt
-
-## Run Application
-
-python -m streamlit run app.py
+1. Dataset understanding and quality inspection.
+2. Data cleaning and preprocessing.
+3. Exploratory data analysis.
+4. Feature engineering, encoding and scaling.
+5. Stratified training and testing split.
+6. Model training and comparison.
+7. Model evaluation and feature importance.
+8. Prediction interface and business recommendations.
 
 ## Data Preprocessing
 
-CHURNSCOPE implements a reproducible data cleaning
-and validation workflow.
+- Inspected missing values, duplicate records and inconsistent categories.
+- Converted TotalCharges into numerical format.
+- Handled missing TotalCharges values for zero-tenure customers.
+- Encoded the target variable.
+- Excluded customerID from model inputs.
+- Applied one-hot encoding and numerical scaling through a reusable preprocessing pipeline.
 
-### Cleaning Operations
+## Model Development
 
-- Removal of unnecessary whitespace.
-- Numerical conversion of TotalCharges.
-- Conditional zero imputation for zero-tenure customers.
-- Exact duplicate removal.
-- Numerical and categorical validation.
-- Service consistency validation.
-- Binary target encoding.
+The following classification algorithms were evaluated:
 
-### Run Preprocessing
-
-python -m src.preprocessing
-
-### Run Automated Tests
-
-python -m pytest tests/test_preprocessing.py -v
-
-### Data Leakage Prevention
-
-Statistical preprocessing, categorical encoding and
-feature scaling will be fitted exclusively on training
-data during model development.
-
-## Exploratory Data Analysis
-
-CHURNSCOPE performs comprehensive exploratory
-analysis to identify customer churn patterns
-and business retention opportunities.
-
-### Analysis Areas
-
-- Customer churn distribution
-- Contract duration analysis
-- Customer tenure segmentation
-- Subscription charges
-- Payment behavior
-- Internet service subscriptions
-- Technical support and online security
-- Customer demographics
-- Multi-feature customer segmentation
-- Numerical feature correlation
-- Monthly subscription revenue exposure
-
-### EDA Deliverables
-
-- 17 high-resolution analytical visualizations
-- Exported statistical summaries
-- Customer segmentation reports
-- Automatically generated business insights
-- Machine-readable JSON analysis reports
-
-### Output Locations
-
-- notebooks/03_exploratory_data_analysis.ipynb
-- reports/figures/
-- reports/eda/
-
-### Responsible Interpretation
-
-All findings represent observed statistical
-associations and should not be interpreted
-as causal relationships.
-
-## Feature Engineering
-
-CHURNSCOPE generates ten additional
-business-oriented customer features representing:
-
-- Customer subscription lifecycle
-- Service adoption
-- Technical support
-- Online security
-- Contract preferences
-- Payment behavior
-- Historical spending
-- Internet subscriptions
-- Streaming subscriptions
-- Early customer lifecycle
-
-### Machine Learning Pipeline
-
-The project implements a reusable Scikit-learn
-pipeline consisting of:
-
-1. Custom feature engineering transformer.
-2. Numerical and categorical imputation.
-3. StandardScaler for continuous features.
-4. OneHotEncoder for categorical features.
-5. Machine learning classifier.
-
-### Dataset Splitting
-
-- Training dataset: 80%
-- Testing dataset: 20%
-- Stratified sampling
-- Random seed: 42
-
-### Data Leakage Prevention
-
-All learned preprocessing transformations are
-fitted exclusively on training data.
-
-Customer identifiers and target-derived
-attributes are excluded from model inputs.
-
-### Feature Engineering Evaluation
-
-Baseline and engineered feature configurations
-will be compared using cross-validation.
-
-### Automated Testing
-
-Run all project tests:
-
-python -m pytest tests/ -v
-
-## Machine Learning Model Training
-
-CHURNSCOPE evaluates multiple classification
-algorithms for customer churn prediction.
-
-### Models Evaluated
-
-- Dummy Classifier
 - Logistic Regression
 - Random Forest
 - Gradient Boosting
 
-### Experimental Methodology
+A Dummy Classifier was also used as a baseline.
 
-- Stratified 80:20 train-test split
-- Five-fold stratified cross-validation
-- Original vs engineered feature comparison
-- Class imbalance handling
-- Randomized hyperparameter optimization
-- Overfitting analysis
+An 80:20 stratified train-test split and five-fold stratified cross-validation were used for model development.
 
-### Evaluation Metrics
+The optimized Gradient Boosting classifier using original input features was selected based on cross-validation ROC-AUC.
 
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-- Average Precision
+## Model Evaluation
 
-ROC-AUC is used as the primary model selection
-metric.
+The final model was evaluated on 1,409 held-out customer records at the standard classification threshold of 0.50.
 
-### Reproduce Model Training
+| Metric | Result |
+|---|---:|
+| Accuracy | 80.62% |
+| Precision | 67.00% |
+| Recall | 53.21% |
+| F1-score | 59.31% |
+| ROC-AUC | 84.77% |
 
+### Confusion Matrix
+
+| Actual / Predicted | Retained | Churned |
+|---|---:|---:|
+| Retained | 937 | 98 |
+| Churned | 175 | 199 |
+
+False positives may result in unnecessary customer outreach, while false negatives represent missed opportunities to identify potential churners.
+
+## Feature Importance
+
+Permutation importance was used to identify influential customer attributes.
+
+| Feature | Importance |
+|---|---:|
+| Contract | 0.071894 |
+| Tenure | 0.047351 |
+| Internet Service | 0.009936 |
+| Monthly Charges | 0.007548 |
+| Online Security | 0.006738 |
+
+Contract type and customer tenure were the two most important predictive attributes.
+
+## Prediction Interface
+
+The Streamlit application allows users to enter customer attributes and receive:
+
+- Predicted churn classification.
+- Model-estimated churn probability.
+- Customer risk assessment.
+- Retention recommendations.
+
+The application includes input validation, error handling and a responsible-use disclaimer. Its configured decision threshold may differ from the standard threshold used in the evaluation table above.
+
+## Project Structure
+
+```text
+CHURNSCOPE/
+├── data/
+├── notebooks/
+├── src/
+├── models/
+├── reports/
+├── .streamlit/
+├── app.py
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yashpardeshi5514/CHURNSCOPE.git
+cd CHURNSCOPE
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the environment on Windows
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Application
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the local URL displayed in the terminal.
+
+## Reproduce the Model
+
+Download the original dataset and place it at:
+
+```text
+data/raw/telco_churn.csv
+```
+
+Run preprocessing:
+
+```bash
+python -m src.preprocessing
+```
+
+Run model training:
+
+```bash
 python -m src.train
+```
 
-### Saved Model
+Execute the model evaluation notebook to regenerate evaluation reports and deployment configuration.
 
-models/churnscope_model.joblib
+## Business Recommendations
 
-### Model Metadata
+- Review flexible contract options.
+- Improve customer onboarding and engagement.
+- Monitor internet service quality.
+- Review subscription pricing.
+- Provide appropriate online security assistance.
 
-models/model_metadata.json
+Detailed findings are available in `reports/business_insights.md`.
 
-### Training Reports
+## Limitations and Responsible AI
 
-reports/training/
+- The model is trained on historical telecommunications data.
+- Recall indicates that some actual churners remain undetected.
+- Cross-validation estimates may be optimistic following model selection.
+- Exploratory analysis was conducted before the train-test split.
+- Predictions may contain demographic bias.
+- Predicted probabilities may be imperfectly calibrated.
+- Feature importance and correlation do not establish causation.
+- Predictions and recommendations require human review.
 
-The serialized model includes preprocessing
-and the trained classifier.
+## AI Assistance Disclosure
 
-Feature engineering is included when selected
-by the cross-validation experiments.
+ChatGPT was used to assist with project planning, code generation, debugging and documentation. AI-assisted code and recommendations require review, testing and understanding before submission.
 
-The independent testing dataset is reserved
-for final model evaluation.
+## Demonstration Video
 
-### Security Note
+Video link: [Add Google Drive or YouTube Unlisted link]
 
-Only load trusted Joblib model artifacts.
-Serialized Python objects may execute code
-when loaded.
-
-## Project Status
-
-Under Development
-
-## Developer
-
-Yash Pardeshi
