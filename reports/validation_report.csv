@@ -1,0 +1,10 @@
+Validation Check,Status
+No Missing Values,PASS
+No Blank Strings,PASS
+No Duplicate Rows,PASS
+Unique Customer IDs,PASS
+TotalCharges Is Numerical,PASS
+Valid Target Labels,PASS
+Valid Numerical Features,PASS
+Valid Categorical Features,PASS
+Consistent Service Features,PASS

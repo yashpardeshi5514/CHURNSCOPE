@@ -32,3 +32,4 @@ Thumbs.db
 *.log
 
 data/raw/*.csv
+data/processed/*.csv

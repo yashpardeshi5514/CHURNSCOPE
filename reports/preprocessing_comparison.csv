@@ -1,0 +1,8 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,7043,7043
+Total Columns,21,21
+Missing Values,0,0
+Duplicate Rows,0,0
+Invalid TotalCharges,11,0
+TotalCharges Data Type,str,float64
+Target Data Type,str,int64

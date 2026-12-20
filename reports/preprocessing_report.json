@@ -1,0 +1,15 @@
+{
+    "project": "CHURNSCOPE",
+    "phase": "Data Cleaning and Preprocessing",
+    "original_rows": 7043,
+    "cleaned_rows": 7043,
+    "original_columns": 21,
+    "cleaned_columns": 21,
+    "total_charges_corrected": 11,
+    "duplicates_removed": 0,
+    "remaining_missing_values": 0,
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "churn_rate": 26.54,
+    "validation_passed": true
+}
