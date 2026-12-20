@@ -1,0 +1,8 @@
+Validation Check,Status
+No Missing Values,PASS
+No Infinite Spending Values,PASS
+Valid Service Counts,PASS
+Valid Binary Features,PASS
+No Target Leakage Columns,PASS
+Row Count Preserved,PASS
+Original Features Preserved,PASS

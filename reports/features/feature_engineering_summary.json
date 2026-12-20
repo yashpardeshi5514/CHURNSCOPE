@@ -1,0 +1,21 @@
+{
+    "project": "CHURNSCOPE",
+    "phase": "Feature Engineering",
+    "original_features": 19,
+    "engineered_features": 10,
+    "total_features_before_encoding": 29,
+    "total_transformed_features": 59,
+    "training_samples": 5634,
+    "testing_samples": 1409,
+    "training_churn_rate": 26.54,
+    "testing_churn_rate": 26.54,
+    "random_state": 42,
+    "test_size": 0.2,
+    "stratified_split": true,
+    "numerical_scaling": "StandardScaler",
+    "categorical_encoding": "OneHotEncoder",
+    "numerical_imputation": "Median",
+    "categorical_imputation": "Most Frequent",
+    "feature_validation_passed": true,
+    "pipeline_validation_passed": true
+}

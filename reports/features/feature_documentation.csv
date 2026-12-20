@@ -1,0 +1,11 @@
+Feature,Type,Description
+TenureGroup,Categorical,Customer lifecycle stage
+TotalServices,Numerical,Number of subscribed service components
+HasSupport,Binary,Technical support subscription
+HasSecurity,Binary,Online security subscription
+IsMonthlyContract,Binary,Month-to-month contract indicator
+IsAutoPayment,Binary,Automatic payment indicator
+AverageMonthlySpend,Numerical,Total charges divided by tenure
+HasInternet,Binary,Internet service indicator
+HasStreaming,Binary,Streaming subscription indicator
+IsNewCustomer,Binary,Customer tenure of six months or less
