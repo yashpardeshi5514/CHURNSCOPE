@@ -127,13 +127,13 @@ with result_col:
         </div>''', unsafe_allow_html=True)
     else:
         p, risk = result["probability"], result["risk"]
-        bg = {"Low":"#c2dedc", "Moderate":"#ece5c7", "High":"#cdc2ae",
-              "Critical":"#116a7b"}.get(risk, "#c2dedc")
+        bg = {"Low":"#BEDEFF", "Moderate":"#ece5c7", "High":"#cdc2ae",
+              "Critical":"#00105B"}.get(risk, "#BEDEFF")
         fg = "#fff" if risk == "Critical" else "#153a40"
         label = "Churn" if result["prediction"] else "Retained"
         note = "Flagged for retention review" if result["prediction"] else "Not flagged at the current threshold"
         st.markdown(f'''<div class="cs-card cs-result">
-        <div class="cs-ring" style="background:conic-gradient(#116a7b {p*100:.3f}%,#e5ece9 0)">
+        <div class="cs-ring" style="background:conic-gradient(#00105B {p*100:.3f}%,#e5ece9 0)">
         <div class="cs-ring-center"><strong>{p:.1%}</strong><small>Churn probability</small></div></div>
         <span class="cs-pill" style="background:{bg};color:{fg}">{escape(risk)} risk</span>
         <h3 style="margin-top:14px">Predicted outcome: {label}</h3>

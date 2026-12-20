@@ -18,5 +18,4 @@ else:
                     unsafe_allow_html=True)
 
 report_bars("internet_analysis.csv", "InternetService", "Churn by internet service")
-st.info("Use these findings to prioritize customer conversations, not to make automatic service or pricing decisions. Proposed interventions have not been proven to reduce churn.")
 footer()

@@ -12,7 +12,6 @@ if not metrics:
 st.markdown(f"**Selected model:** {metadata.get('model_name', 'Unavailable')} · "
             f"**Feature set:** {metadata.get('feature_set', '—')} · "
             f"**Configuration:** {metadata.get('configuration', '—')}")
-st.caption(f"Held-out test set · {count(metadata.get('testing_samples'))} records · Standard decision threshold: {percent(metrics.get('Threshold'))}")
 
 metric_cards([(label, percent(metrics.get(key))) for label, key in [
     ("Accuracy","Accuracy"), ("Precision","Precision"), ("Recall","Recall"),
@@ -44,5 +43,4 @@ if not comparison.empty:
     st.dataframe(comparison[columns].round(4), hide_index=True, use_container_width=True)
 else:
     st.info("Model comparison report unavailable.")
-st.caption("The final model should be selected by cross-validation ROC-AUC, not by accuracy alone. A training–validation score gap may indicate overfitting.")
 footer()

@@ -26,11 +26,11 @@ with left:
         <div class="cs-card">
           <h3>Customer distribution</h3>
           <div class="cs-muted">Historical records, not live predictions</div>
-          <div style="font-size:2.5rem;font-weight:750;color:#116a7b;margin-top:14px">{rate_text}</div>
+          <div style="font-size:2.5rem;font-weight:750;color:#00105B;margin-top:14px">{rate_text}</div>
           <div class="cs-muted">Observed churn</div>
           <div class="cs-split"><span style="width:{retained:.3f}%"></span><span style="width:{float(rate):.3f}%"></span></div>
-          <div class="cs-legend"><span><i class="cs-dot" style="background:#c2dedc"></i>Retained {retained:.2f}%</span>
-          <span><i class="cs-dot" style="background:#116a7b"></i>Churned {float(rate):.2f}%</span></div>
+          <div class="cs-legend"><span><i class="cs-dot" style="background:#BEDEFF"></i>Retained {retained:.2f}%</span>
+          <span><i class="cs-dot" style="background:#00105B"></i>Churned {float(rate):.2f}%</span></div>
         </div>''', unsafe_allow_html=True)
     report_bars("tenure_analysis.csv", "TenureGroup", "Churn by tenure")
 with right:
