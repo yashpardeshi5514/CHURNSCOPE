@@ -217,11 +217,7 @@ Detailed findings are available in `reports/business_insights.md`.
 - Feature importance and correlation do not establish causation.
 - Predictions and recommendations require human review.
 
-## AI Assistance Disclosure
-
-ChatGPT was used to assist with project planning, code generation, debugging and documentation. AI-assisted code and recommendations require review, testing and understanding before submission.
-
 ## Demonstration Video
 
-Video link: [Add Google Drive or YouTube Unlisted link]
+Video link: [https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing]([url](https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing))
 
