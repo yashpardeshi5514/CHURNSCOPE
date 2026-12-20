@@ -1,0 +1,14 @@
+{
+    "model_name": "Gradient Boosting",
+    "positive_class": 1,
+    "decision_threshold": 0.07,
+    "default_threshold": 0.5,
+    "risk_levels": {
+        "low_upper": 0.25,
+        "moderate_upper": 0.5,
+        "high_upper": 0.75
+    },
+    "probability_calibrated": false,
+    "threshold_policy": "Hypothetical business cost minimization",
+    "requires_human_review": true
+}

@@ -1,0 +1,71 @@
+{
+    "project": "CHURNSCOPE",
+    "model_name": "Gradient Boosting",
+    "feature_set": "Original",
+    "configuration": "Optimized",
+    "testing_samples": 1409,
+    "default_threshold": 0.5,
+    "optimized_threshold": 0.07,
+    "threshold_selection_method": "Training out-of-fold cost minimization",
+    "default_metrics": {
+        "Threshold": 0.5,
+        "Accuracy": 0.8062455642299503,
+        "Precision": 0.67003367003367,
+        "Recall": 0.5320855614973262,
+        "F1": 0.5931445603576752,
+        "ROC_AUC": 0.8476685008654319,
+        "Average_Precision": 0.6645113229039745,
+        "Specificity": 0.9053140096618357,
+        "Brier_Score": 0.13461212228378058,
+        "TN": 937,
+        "FP": 98,
+        "FN": 175,
+        "TP": 199,
+        "Alert_Rate": 0.21078779276082327
+    },
+    "optimized_metrics": {
+        "Threshold": 0.07,
+        "Accuracy": 0.5571327182398864,
+        "Precision": 0.3719262295081967,
+        "Recall": 0.9705882352941176,
+        "F1": 0.5377777777777778,
+        "ROC_AUC": 0.8476685008654319,
+        "Average_Precision": 0.6645113229039745,
+        "Specificity": 0.4077294685990338,
+        "Brier_Score": 0.13461212228378058,
+        "TN": 422,
+        "FP": 613,
+        "FN": 11,
+        "TP": 363,
+        "Alert_Rate": 0.6926898509581263
+    },
+    "business_assumptions": {
+        "false_positive_cost": 10,
+        "false_negative_cost": 100,
+        "currency": "USD",
+        "hypothetical": true
+    },
+    "business_results": {
+        "default_estimated_cost": 18480,
+        "optimized_estimated_cost": 7230,
+        "estimated_cost_reduction": 11250,
+        "cost_reduction_percentage": 60.87662337662337,
+        "additional_churners_detected": 164,
+        "additional_alerts": 679
+    },
+    "calibration": {
+        "brier_score": 0.13461212228378058,
+        "baseline_brier_score": 0.1949799619120813
+    },
+    "limitations": [
+        "Dataset represents historical telecom customers.",
+        "Business costs are hypothetical assumptions.",
+        "Predicted probabilities may be imperfectly calibrated.",
+        "Full-dataset exploratory analysis preceded the split.",
+        "Cross-validation estimates may be optimistic after model selection.",
+        "Demographic analysis does not establish fairness.",
+        "Predictions require human review.",
+        "Correlation does not establish causation."
+    ],
+    "test_evaluation_completed": true
+}

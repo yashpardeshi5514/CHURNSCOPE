@@ -72,5 +72,38 @@
     },
     "model_size_mb": 0.1117544174194336,
     "sklearn_version": "1.10.0",
-    "test_evaluation_completed": false
+    "test_evaluation_completed": true,
+    "decision_threshold": 0.07,
+    "test_metrics_default": {
+        "Threshold": 0.5,
+        "Accuracy": 0.8062455642299503,
+        "Precision": 0.67003367003367,
+        "Recall": 0.5320855614973262,
+        "F1": 0.5931445603576752,
+        "ROC_AUC": 0.8476685008654319,
+        "Average_Precision": 0.6645113229039745,
+        "Specificity": 0.9053140096618357,
+        "Brier_Score": 0.13461212228378058,
+        "TN": 937,
+        "FP": 98,
+        "FN": 175,
+        "TP": 199,
+        "Alert_Rate": 0.21078779276082327
+    },
+    "test_metrics_optimized": {
+        "Threshold": 0.07,
+        "Accuracy": 0.5571327182398864,
+        "Precision": 0.3719262295081967,
+        "Recall": 0.9705882352941176,
+        "F1": 0.5377777777777778,
+        "ROC_AUC": 0.8476685008654319,
+        "Average_Precision": 0.6645113229039745,
+        "Specificity": 0.4077294685990338,
+        "Brier_Score": 0.13461212228378058,
+        "TN": 422,
+        "FP": 613,
+        "FN": 11,
+        "TP": 363,
+        "Alert_Rate": 0.6926898509581263
+    }
 }
