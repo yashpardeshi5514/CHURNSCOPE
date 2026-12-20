@@ -1,0 +1,21 @@
+{
+    "project": "CHURNSCOPE",
+    "phase": "Model Training",
+    "models_evaluated": 4,
+    "configurations_evaluated": 7,
+    "cross_validation_folds": 5,
+    "hyperparameter_candidates": 12,
+    "selected_model": "Gradient Boosting",
+    "selected_feature_set": "Original",
+    "selected_configuration": "Optimized",
+    "cross_validation_metrics": {
+        "Accuracy": 0.8052912446158478,
+        "Precision": 0.6712286804138714,
+        "Recall": 0.5224080267558529,
+        "F1": 0.5871283242574641,
+        "ROC_AUC": 0.8496662038794532,
+        "Average_Precision": 0.6715468908630559
+    },
+    "model_saved": true,
+    "test_evaluation_completed": false
+}

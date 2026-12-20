@@ -156,6 +156,70 @@ Run all project tests:
 
 python -m pytest tests/ -v
 
+## Machine Learning Model Training
+
+CHURNSCOPE evaluates multiple classification
+algorithms for customer churn prediction.
+
+### Models Evaluated
+
+- Dummy Classifier
+- Logistic Regression
+- Random Forest
+- Gradient Boosting
+
+### Experimental Methodology
+
+- Stratified 80:20 train-test split
+- Five-fold stratified cross-validation
+- Original vs engineered feature comparison
+- Class imbalance handling
+- Randomized hyperparameter optimization
+- Overfitting analysis
+
+### Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- Average Precision
+
+ROC-AUC is used as the primary model selection
+metric.
+
+### Reproduce Model Training
+
+python -m src.train
+
+### Saved Model
+
+models/churnscope_model.joblib
+
+### Model Metadata
+
+models/model_metadata.json
+
+### Training Reports
+
+reports/training/
+
+The serialized model includes preprocessing
+and the trained classifier.
+
+Feature engineering is included when selected
+by the cross-validation experiments.
+
+The independent testing dataset is reserved
+for final model evaluation.
+
+### Security Note
+
+Only load trusted Joblib model artifacts.
+Serialized Python objects may execute code
+when loaded.
+
 ## Project Status
 
 Under Development
