@@ -1,0 +1,3 @@
+PaymentType,Total_Customers,Churned_Customers,Retained_Customers,Churn_Rate
+Manual,3977,1379,2598,34.67
+Automatic,3066,490,2576,15.98

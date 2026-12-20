@@ -1,0 +1,5 @@
+MonthlyChargeGroup,Total_Customers,Churned_Customers,Retained_Customers,Churn_Rate
+Premium ($65-$95),2604,936,1668,35.94
+High Value (> $95),1295,418,877,32.28
+Standard ($35-$65),1409,326,1083,23.14
+Budget (≤ $35),1735,189,1546,10.89

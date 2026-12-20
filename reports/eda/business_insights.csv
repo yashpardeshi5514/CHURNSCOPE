@@ -1,0 +1,7 @@
+id,category,finding,recommendation
+1,Contract,Month-to-month customers have a churn rate of 42.71%.,Offer suitable loyalty benefits and optional long-term subscription plans.
+2,Customer Tenure,Customers in the 0-6 Months segment have a churn rate of 52.94%.,Provide proactive onboarding and customer lifecycle support.
+3,Subscription Charges,"Churned customers have average monthly charges of $74.44, compared with $61.27 for retained customers.",Investigate plan suitability and perceived subscription value.
+4,Payment Method,Electronic check customers have a churn rate of 45.29%.,Improve billing experiences and offer optional automatic payment methods.
+5,Internet Service,Fiber optic customers have a churn rate of 41.89%.,"Investigate service quality, pricing and customer satisfaction."
+6,Revenue Exposure,"Historically churned customers represent $139,130.85 in recorded monthly subscription value.",Consider subscription value alongside customer risk and intervention costs.

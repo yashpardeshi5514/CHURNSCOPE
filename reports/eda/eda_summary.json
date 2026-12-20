@@ -1,0 +1,26 @@
+{
+    "project": "CHURNSCOPE",
+    "phase": "Exploratory Data Analysis",
+    "total_customers": 7043,
+    "retained_customers": 5174,
+    "churned_customers": 1869,
+    "overall_churn_rate": 26.54,
+    "retention_rate": 73.46,
+    "highest_churn_contract": "Month-to-month",
+    "highest_contract_churn_rate": 42.71,
+    "highest_churn_tenure_group": "0-6 Months",
+    "highest_tenure_churn_rate": 52.94,
+    "highest_churn_payment_method": "Electronic check",
+    "highest_churn_internet_service": "Fiber optic",
+    "total_monthly_subscription_value": 456116.6,
+    "churned_monthly_subscription_value": 139130.85,
+    "churned_subscription_value_share": 30.5,
+    "business_insights_generated": 6,
+    "limitations": [
+        "Observational dataset",
+        "Correlation does not establish causation",
+        "No verified intervention outcomes",
+        "No longitudinal customer event history",
+        "Recorded subscription value is not confirmed revenue loss"
+    ]
+}
