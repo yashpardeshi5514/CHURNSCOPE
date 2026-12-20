@@ -219,5 +219,5 @@ Detailed findings are available in `reports/business_insights.md`.
 
 ## Demonstration Video
 
-Video link: [https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing]([url](https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing))
+Video link: [https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing](https://drive.google.com/file/d/11cZuhFaT1As4a_WmL0cESCvdSoipyHng/view?usp=sharing)
 
